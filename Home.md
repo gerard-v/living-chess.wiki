@@ -15,3 +15,8 @@ The process leading to a single move can have the form of:
 The bidding process seems the best candidate of the above, since the others will probably lead to more or less random, unintelligent play.
 Note that we should prevent a central point of intelligence somehow sneaking in through the back door.
 
+***
+
+Python pointers:
+* In unraveling the FEN-coded starting position, the string function `split` may prove helpful. For instance, try `"ik en mijn grote mond".split()` and `"abracadabra".split('a')`
+
