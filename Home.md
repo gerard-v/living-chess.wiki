@@ -1,5 +1,7 @@
 This project is transferred to gerard-v.
 
+***
+
 Living Chess is a chess engine in which every piece has a will of its own. There is no central point of intelligence.
 
 Interesting aspects of this kind of mechanism are:
@@ -16,7 +18,10 @@ The bidding process seems the best candidate of the above, since the others will
 Note that we should prevent a central point of intelligence somehow sneaking in through the back door.
 
 ***
+The *README.md* file should contain terse descriptions of all files in this depository.
 
-Python pointers:
+***
+
+**Python pointers**:
 * In unraveling the FEN-coded starting position, the string function `split` may prove helpful. For instance, try `"ik en mijn grote mond".split()` and `"abracadabra".split('a')`
 
