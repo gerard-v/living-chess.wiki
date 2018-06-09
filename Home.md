@@ -24,4 +24,6 @@ The *README.md* file should contain terse descriptions of all files in this depo
 
 **Python pointers**:
 * In unraveling the FEN-coded starting position, the string function `split` may prove helpful. For instance, try `"ik en mijn grote mond".split()` and `"abracadabra".split('a')`
-
+* If you want to get at all elements of a list, or characters of a string, just for their value and not for their index, use `for x in s:` instead of `for i in range(len(s)):`.
+* If you want to know whether a list or string contains a specific element or character, use `in`, e.g. `if x in s:`
+* To convert a string of one or more digits to a number, use `int`, e.g. `int(9)` yields the integer 9.
